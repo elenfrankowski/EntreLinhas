@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entre Linhas – Livraria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+  <script src="./script/script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+  <div class="logo">
+    <img src="./imagens/logo.jpg" alt="Logo Entre Linhas">
+    <h1>Entre Linhas</h1>
+  </div>
+
+  <div class="nav-search">
+    <nav class="nav">
+      <a href="index.html" class="active">Início</a>
+      <a href="livros.html">Livros</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+    <div class="search-bar">
+      <input type="text" placeholder="Buscar livros...">
+      <button>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" viewBox="0 0 16 16">
+          <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 1.398a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <!-- ===== HERO / CARROSSEL ===== -->
+  <section id="home" class="hero">
+    <div class="carousel">
+      <div class="slide active">
+        <img src="./imagens/livros_cafe.jpg" alt="Livros e café">
+        <div class="overlay">
+          <h2>Um bom livro transforma o seu dia ☕</h2>
+          <p>Descubra novas histórias que inspiram e encantam.</p>
+          <a href="#destaques" class="btn">Explorar</a>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="./imagens/estante.png" alt="Estante de livros">
+        <div class="overlay">
+          <h2>Promoções de outono 🍂</h2>
+          <p>Descontos em títulos que você vai amar.</p>
+          <a href="#novidades" class="btn">Ver novidades</a>
+        </div>
+      </div>
+      <div class="slide">
+      <img src="./imagens/pessoalendo.jpg" alt="Pessoa lendo um livro">
+      <div class="overlay">
+        <h2>Momentos de leitura inesquecíveis 📖</h2>
+        <p>Encontre aquele livro que você não vai conseguir largar.</p>
+        <a href="#destaques" class="btn">Descubra</a>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ===== DESTAQUES ===== -->
+  <section id="destaques" class="livros">
+    <h2>Livros em Destaque</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="./imagens/pequeno_principe.webp" alt="O Pequeno Príncipe">
+        <h3>O Pequeno Príncipe</h3>
+        <p>Um clássico atemporal sobre amor e amizade.</p>
+        <button>Ver mais</button>
+      </div>
+      <div class="card">
+        <img src="./imagens/orgulho_preconceito.jpg" alt="Orgulho e Preconceito">
+        <h3>Orgulho e Preconceito</h3>
+        <p>Romance, ironia e lições sobre a sociedade.</p>
+        <button>Ver mais</button>
+      </div>
+      <div class="card">
+        <img src="./imagens/menina_roubava_livros.webp" alt="A Menina que Roubava Livros">
+        <h3>A Menina que Roubava Livros</h3>
+        <p>Uma história emocionante durante a Segunda Guerra.</p>
+        <button>Ver mais</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOVIDADES ===== -->
+  <section id="novidades" class="novidades">
+  <h2>Novidades na Livraria</h2>
+  <div class="news">
+    <article>
+      <img src="./imagens/clube_leitura.jpg" alt="Evento de leitura">
+      <div>
+        <h3>Clube de Leitura: Literatura Brasileira</h3>
+        <p>Participe do nosso clube de leitura mensal e descubra autores incríveis.</p>
+        <a href="#destaques" class="btn">Participar</a>
+      </div>
+    </article>
+    <article class="nova-colecao">
+      <img src="./imagens/nova_colecao.jpg" alt="Nova coleção">
+      <div>
+        <h3>Coleção “Letras do Mundo”</h3>
+        <p>Uma nova seleção de títulos internacionais chegou à Entre Linhas!</p>
+        <a href="#destaques" class="btn">Ver coleção</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+  <div class="footer-container">
+    
+    <div class="footer-section footer-logo">
+      <div class="logo-footer">
+        <img src="./imagens/logo.jpg" alt="Logo Entre Linhas">
+        <h3>Entre Linhas</h3>
+      </div>
+        <p>Histórias que inspiram, emocionam e transformam.</p>
+    </div>
+
+    <div class="footer-section footer-links">
+      <h4>Links Úteis</h4>
+      <a href="index.html">Início</a>
+      <a href="livros.html">Livros</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </div>
+
+    <div class="footer-section footer-social">
+      <h4>Siga-nos</h4>
+      <div class="social-icons">
+        <a href="#"><img src="./imagens/face.png" alt="Facebook"> <span>Facebook</span></a>
+        <a href="#"><img src="./imagens/insta.png" alt="Instagram"> <span>Instagram</span></a>
+      </div>
+      <h4>Formas de Pagamento</h4>
+      <div class="payment-icons">
+        <img src="./imagens/visa.png" alt="Visa">
+        <img src="./imagens/mastercard.png" alt="MasterCard">
+        <img src="./imagens/pix.webp" alt="Pix">
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p class="copy">© 2025 Entre Linhas | Feito com ☕ e ❤️</p>
+  </div>
+</footer>
+
+</body>
+</html>

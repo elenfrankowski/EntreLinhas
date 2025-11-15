@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entre Linhas – Livraria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+  <script src="./script/script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="logo">
+      <img src="./imagens/logo.jpg" alt="Logo Entre Linhas">
+      <h1>Entre Linhas</h1>
+    </div>
+
+    <div class="nav-search">
+      <nav class="nav">
+        <a href="index.html">Início</a>
+        <a href="livros.html" class="active">Livros</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+      <div class="search-bar">
+        <input type="text" placeholder="Buscar livros...">
+        <button>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" viewBox="0 0 16 16">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 1.398a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CATEGORIAS CENTRALIZADAS ===== -->
+<section class="categorias centralizado" style="margin-top: 3rem;">
+  <button class="ativa">Romance</button>
+  <button>Ficção</button>
+  <button>Clássicos</button>
+  <button>Suspense</button>
+  <button>Fantasia</button>
+  <button>Poesia</button>
+  <button>Autoajuda</button>
+  <button>Infantis</button>
+</section>
+
+<!-- ===== CATÁLOGO DE LIVROS ===== -->
+<main class="catalogo">
+
+  <!-- ROMANCE -->
+  <section class="categoria">
+    <h2>Livros de Romance</h2>
+    <div class="livros destaque">
+      <div class="card">
+        <img src="./imagens/orgulho_preconceito.jpg" alt="Orgulho e Preconceito">
+        <h3>Orgulho e Preconceito</h3>
+        <p>Jane Austen</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/antes-de-voce.jpg" alt="Como Eu Era Antes de Você">
+        <h3>Como Eu Era Antes de Você</h3>
+        <p>Jojo Moyes</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/culpa-estrelas.jpg" alt="A Culpa é das Estrelas">
+        <h3>A Culpa é das Estrelas</h3>
+        <p>John Green</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FICÇÃO -->
+  <section class="categoria">
+    <h2>Livros de Ficção</h2>
+    <div class="livros destaque">
+      <div class="card">
+        <img src="./imagens/1984.jpg" alt="1984">
+        <h3>1984</h3>
+        <p>George Orwell</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/451.jpg" alt="Fahrenheit 451">
+        <h3>Fahrenheit 451</h3>
+        <p>Ray Bradbury</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/maze.jpg" alt="Maze Runner">
+        <h3>Maze Runner</h3>
+        <p>James Dashner</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clássicos -->
+  <section class="categoria">
+    <h2>Clássicos</h2>
+    <div class="livros destaque">
+      <div class="card">
+        <img src="./imagens/hamlet.jpg" alt="Hamlet">
+        <h3>Hamlet</h3>
+        <p>William Shakespeare</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/domcasmurro.jpg" alt="Dom Casmurro">
+        <h3>Dom Casmurro</h3>
+        <p>Machado de Assis</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/mobydick.jpg" alt="Moby Dick">
+        <h3>Moby Dick</h3>
+        <p>Herman Melville</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Suspense -->
+  <section class="categoria">
+    <h2>Suspense</h2>
+    <div class="livros destaque">
+      <div class="card">
+        <img src="./imagens/garota-exemplar.jpg" alt="Garota Exemplar">
+        <h3>Garota Exemplar</h3>
+        <p>Gillian Flynn</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/silencio-inocentes.jpg" alt="O Silêncio dos Inocentes">
+        <h3>O Silêncio dos Inocentes</h3>
+        <p>Thomas Harris</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/nunca-minta.jpg" alt="Nunca Minta">
+        <h3>Nunca Minta</h3>
+        <p>Freida McFadden</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fantasia -->
+  <section class="categoria">
+    <h2>Fantasia</h2>
+    <div class="livros destaque">
+      <div class="card">
+        <img src="./imagens/fabricante-lagrimas.jpg" alt="O Fabricante de Lágrimas">
+        <h3>O Fabricante de Lágrimas</h3>
+        <p>Erin Doom</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/senhor-aneis.webp" alt="O Senhor dos Anéis">
+        <h3>O Senhor dos Anéis</h3>
+        <p>J.R.R. Tolkien</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/princesa-cinzas.jpg" alt="Princesa das Cinzas">
+        <h3>Princesa das Cinzas</h3>
+        <p>Laura Sebastian</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Poesia -->
+  <section class="categoria">
+    <h2>Poesia</h2>
+    <div class="livros destaque">
+      <div class="card">
+        <img src="./imagens/flor-poemas.jpg" alt="Flor de Poemas">
+        <h3>Flor de Poemas</h3>
+        <p>Cecília Meireles</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/venus.jpg" alt="Vênus e Adonis">
+        <h3>Vênus e Adonis</h3>
+        <p>William Shakespeare</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/toda-poesia.jpg" alt="Toda Poesia">
+        <h3>Toda Poesia</h3>
+        <p>Paulo Leminski</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Autoajuda -->
+  <section class="categoria">
+    <h2>Autoajuda</h2>
+    <div class="livros destaque">
+      <div class="card">
+        <img src="./imagens/poder-habito.png" alt="O Poder do Hábito">
+        <h3>O Poder do Hábito</h3>
+        <p>Charles Duhigg</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/fazer-amigos.jpg" alt="Como Fazer Amigos e Influenciar Pessoas">
+        <h3>Como Fazer Amigos e Influenciar Pessoas</h3>
+        <p>Dale Carnegie</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/homemrico.jpg" alt="O Homem Mais Rico da Babilônia">
+        <h3>O Homem Mais Rico da Babilônia</h3>
+        <p>George S. Clason</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Infantis -->
+  <section class="categoria">
+    <h2>Infantis</h2>
+    <div class="livros destaque">
+      <div class="card">
+        <img src="./imagens/pequeno_principe.webp" alt="O Pequeno Príncipe">
+        <h3>O Pequeno Príncipe</h3>
+        <p>Antoine de Saint-Exupéry</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/chapeuzinho.webp" alt="Chapeuzinho Vermelho">
+        <h3>Chapeuzinho Vermelho</h3>
+        <p>Mara Alperin</p>
+      </div>
+      <div class="card">
+        <img src="./imagens/cachinhos.webp" alt="Cachinhos Douradose os  Três Ursos">
+        <h3>Cachinhos Dourados e os  Três Ursos</h3>
+        <p>Irmãos Grimm</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      
+      <div class="footer-section footer-logo">
+        <div class="logo-footer">
+          <img src="./imagens/logo.jpg" alt="Logo Entre Linhas">
+          <h3>Entre Linhas</h3>
+        </div>
+        <p>Histórias que inspiram, emocionam e transformam.</p>
+      </div>
+
+      <div class="footer-section footer-links">
+        <h4>Links Úteis</h4>
+        <a href="index.html">Início</a>
+        <a href="livros.html">Livros</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </div>
+
+      <div class="footer-section footer-social">
+        <h4>Siga-nos</h4>
+        <div class="social-icons">
+          <a href="#"><img src="./imagens/face.png" alt="Facebook"> <span>Facebook</span></a>
+          <a href="#"><img src="./imagens/insta.png" alt="Instagram"> <span>Instagram</span></a>
+        </div>
+        <h4>Formas de Pagamento</h4>
+        <div class="payment-icons">
+          <img src="./imagens/visa.png" alt="Visa">
+          <img src="./imagens/mastercard.png" alt="MasterCard">
+          <img src="./imagens/pix.webp" alt="Pix">
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copy">© 2025 Entre Linhas | Feito com ☕ e ❤️</p>
+    </div>
+  </footer>
+
+</body>
+</html>
